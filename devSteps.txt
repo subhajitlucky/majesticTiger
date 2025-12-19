@@ -1,0 +1,5 @@
+phase 1 : schema built sucessfully
+
+phase 2 : mongoose connect agent done
+
+phase 3 : server defined
